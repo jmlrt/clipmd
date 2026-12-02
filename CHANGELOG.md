@@ -27,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Suppressed the urllib3 SOCKS dependency warning at startup when optional PySocks is not installed
 - `triage` command no longer re-fetches articles whose source URL redirects to a different domain (e.g. blog migration): both the pre-redirect and final URL are now cached after a successful fetch
 - `triage` command now shows the full list of move errors instead of truncating at 5
 - `triage` command no longer re-fetches articles that were previously organized into subdirectories but had no cache entry (e.g. articles organized before caching was implemented)
